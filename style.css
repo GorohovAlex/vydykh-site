@@ -1,0 +1,6 @@
+:root{color-scheme:light dark}
+body{margin:0 auto;max-width:680px;padding:24px 20px 64px;font:17px/1.6 -apple-system,system-ui,sans-serif}
+nav{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:32px;font-size:15px}
+h1{font-size:28px;line-height:1.25}
+h2{font-size:20px;margin-top:32px}
+h3{font-size:17px;margin-bottom:0}
